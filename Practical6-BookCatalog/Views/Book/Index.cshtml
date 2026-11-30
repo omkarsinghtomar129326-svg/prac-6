@@ -1,0 +1,22 @@
+@model List<Practical6_BookCatalog.Models.Book>
+@{ ViewBag.Title = "Book Catalog"; }
+
+<h2>Book Catalog</h2>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>ID</th><th>Title</th><th>Author</th><th>Genre</th><th>Price (₹)</th><th>Stock</th><th></th>
+    </tr>
+    @foreach (var b in Model)
+    {
+        <tr>
+            <td>@b.BookId</td>
+            <td>@b.Title</td>
+            <td>@b.Author</td>
+            <td>@b.Genre</td>
+            <td>@b.Price</td>
+            <td>@b.Stock</td>
+            <td>@Html.ActionLink("Details", "Details", new { id = b.BookId })</td>
+        </tr>
+    }
+</table>

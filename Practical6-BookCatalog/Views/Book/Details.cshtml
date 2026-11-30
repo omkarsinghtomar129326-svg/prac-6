@@ -1,0 +1,10 @@
+@model Practical6_BookCatalog.Models.Book
+@{ ViewBag.Title = "Book Details"; }
+
+<h2>@Model.Title</h2>
+<p><strong>Author:</strong> @Model.Author</p>
+<p><strong>Genre:</strong> @Model.Genre</p>
+<p><strong>Price:</strong> ₹@Model.Price</p>
+<p><strong>In stock:</strong> @Model.Stock</p>
+
+@Html.ActionLink("Back to catalog", "Index")
